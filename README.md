@@ -1,13 +1,13 @@
 # Squish
 
-A Mac app that makes images, video and Lottie files smaller. Still in progress.
+A Mac app that converts and compresses images, video and animation into smaller files.
 
 ![Squish with five sample images loaded, showing the size of each one](images/squish.png)
 
-Drop in your files, or paste them, and Squish sorts them by type. Pictures come out as WebP and video as MP4, or WebM where the background is see-through. Lottie animations become video too.
+Drop images, clips and Lottie files into the same batch and see how much space each export saves. Squish handles the format choices. Images come out as WebP. Video comes out as MP4 unless it needs to keep a transparent background, in which case it exports as WebM. Lottie animations can be rendered to video in the same pass.
 
-As it works you see how much space each file has saved, and the total. When it's done, everything lands in the folder you chose.
+The quality settings are fixed, so there’s nothing to adjust for each file. If converting a video would make it bigger, Squish keeps the original instead, and it never deletes the files you started with.
 
-I made it for getting pictures and film ready for websites, where every heavy file slows the page down. The code is private.
+The app is built with Swift and SwiftUI and runs FFmpeg, cwebp and pngquant on the Mac, so nothing has to be uploaded. Lottie files go through a fast renderer called rlottie, with a second one for files that contain images or that rlottie can’t read. Still in development.
 
-I designed Squish and AI writes the code. See my other tools on [my profile](https://github.com/MrJarrad) and my client work at [jarrad.design](https://jarrad.design).
+The code is private. See my other tools on [my profile](https://github.com/MrJarrad).
